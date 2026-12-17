@@ -1,0 +1,7 @@
+/bin/
+/obj/
+/build/
+/cache/
+/modele/
+/recompilation/
+*.user
